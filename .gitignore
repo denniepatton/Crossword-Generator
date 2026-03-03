@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+._*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output PDFs generated in the project root (keep example/ committed)
+/*.pdf
+
+# Byte-compiled / temp
+*.log
+*.bak
+*.tmp
+
+# Excel lock files
+~$*.xlsx
